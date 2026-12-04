@@ -47,7 +47,7 @@ def load_playlist_songs(playlist_filename):
     """Collect the distinct song keys from my exported playlists.
 
     Parameter playlist_filename: filename of the playlist JSON export
-    Returns: a MultiIndex of unique artist and track pairs
+    Returns: an index of unique artist and track pairs
     """
     with open(playlist_filename, encoding="utf-8-sig") as playlist_file:
         playlists = json.load(playlist_file)["playlists"]
